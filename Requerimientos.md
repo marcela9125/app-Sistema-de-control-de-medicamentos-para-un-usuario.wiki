@@ -37,3 +37,14 @@
 * El usuario podrá realizar el seguimiento de las entregas solicitadas, con información sobre el estado de la solicitud (pendiente, en camino, entregado).
 * Si la EPS no hace entrega a domicilio. La EPS debe traer un mensaje con infomación donde puede ir el usuarioa reclamar su medicamento.
 
+**Interacción con EPS (si aplica)**
+
+* Si la EPS del usuario proporciona una API o acceso a su sistema, la aplicación podrá integrarse para obtener información sobre la disponibilidad de medicamentos y entregas a domicilio.
+
+* La aplicación podrá verificar los datos de usuario con la EPS para garantizar que la entrega se realice correctamente.
+
+**Notificaciones y Alertas**
+
+* Recordatorios automáticos para que el usuario no olvide tomar su medicación.
+
+* Si se realizan modificaciones en la entrega a domicilio (por ejemplo, cambios en el tiempo estimado de llegada), el sistema debe notificar al usuario.
