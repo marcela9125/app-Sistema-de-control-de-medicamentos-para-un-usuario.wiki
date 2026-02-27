@@ -14,9 +14,26 @@
 
 **Gestión de Medicamentos**
 
-El usuario podrá ingresar los medicamentos que está tomando, con detalles como nombre, dosis, frecuencia, y horario de toma.
+* El usuario podrá ingresar los medicamentos que está tomando, con detalles como nombre, dosis, frecuencia, y horario de toma.
 
-Permitir la modificación de los medicamentos registrados, como el cambio de dosis o horarios.
+* Permitir la modificación de los medicamentos registrados, como el cambio de dosis o horarios.
 
-El usuario podrá eliminar medicamentos que ya no esté tomando o que haya dejado de usar.
+* El usuario podrá eliminar medicamentos que ya no esté tomando o que haya dejado de usar.
+
+**Recordatorios de Medicamentos**
+
+* El sistema enviará notificaciones (por ejemplo, alertas en la web, correos electrónicos o notificaciones push) para recordar al usuario que debe tomar sus medicamentos en el horario establecido.
+
+* El usuario podrá configurar el tipo de notificación (sonido, mensaje, etc.) y la frecuencia (una vez al día, cada vez que debe tomar una dosis, etc.).
+
+* Los recordatorios estarán disponibles en un calendario o lista visual donde se muestre qué medicamentos deben tomarse y en qué horarios.
+
+**Entrega a Domicilio (con EPS asociada)**
+
+* El usuario podrá solicitar la entrega de medicamentos a su domicilio si su EPS lo ofrece, especificando la cantidad y tipo de medicamento.
+
+* El sistema consultará si la EPS del usuario permite la entrega a domicilio de los medicamentos solicitados.
+
+* El usuario podrá realizar el seguimiento de las entregas solicitadas, con información sobre el estado de la solicitud (pendiente, en camino, entregado).
+* Si la EPS no hace entrega a domicilio. La EPS debe traer un mensaje con infomación donde puede ir el usuarioa reclamar su medicamento.
 
