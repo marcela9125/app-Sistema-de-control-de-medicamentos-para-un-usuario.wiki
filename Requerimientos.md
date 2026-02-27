@@ -1,10 +1,10 @@
-**Interfaz de Usuario**
+### **Interfaz de Usuario**
 
 * La aplicación debe ser fácil de usar, con una interfaz clara y accesible en dispositivos móviles y de escritorio.
 
 * La aplicación debe mostrar la lista de medicamentosz, horarios, recordatorios y notificaciones de manera clara y ordenada.
 
-**Perfil de Usuario**
+### **Perfil de Usuario**
 
 * El sistema permitirá que los usuarios se registren con datos personales como nombre, dirección, EPS y otros datos relevantes.
 
@@ -12,7 +12,7 @@
 
 * El sistema debe permitir la recuperación de contraseñas en caso de olvido.
 
-**Gestión de Medicamentos**
+### **Gestión de Medicamentos**
 
 * El usuario podrá ingresar los medicamentos que está tomando, con detalles como nombre, dosis, frecuencia, y horario de toma.
 
@@ -20,7 +20,7 @@
 
 * El usuario podrá eliminar medicamentos que ya no esté tomando o que haya dejado de usar.
 
-**Recordatorios de Medicamentos**
+### **Recordatorios de Medicamentos**
 
 * El sistema enviará notificaciones (por ejemplo, alertas en la web, correos electrónicos o notificaciones push) para recordar al usuario que debe tomar sus medicamentos en el horario establecido.
 
@@ -28,7 +28,7 @@
 
 * Los recordatorios estarán disponibles en un calendario o lista visual donde se muestre qué medicamentos deben tomarse y en qué horarios.
 
-**Entrega a Domicilio (con EPS asociada)**
+### **Entrega a Domicilio (con EPS asociada)**
 
 * El usuario podrá solicitar la entrega de medicamentos a su domicilio si su EPS lo ofrece, especificando la cantidad y tipo de medicamento.
 
@@ -37,13 +37,13 @@
 * El usuario podrá realizar el seguimiento de las entregas solicitadas, con información sobre el estado de la solicitud (pendiente, en camino, entregado).
 * Si la EPS no hace entrega a domicilio. La EPS debe traer un mensaje con infomación donde puede ir el usuarioa reclamar su medicamento.
 
-**Interacción con EPS (si aplica)**
+### **Interacción con EPS (si aplica)**
 
 * Si la EPS del usuario proporciona una API o acceso a su sistema, la aplicación podrá integrarse para obtener información sobre la disponibilidad de medicamentos y entregas a domicilio.
 
 * La aplicación podrá verificar los datos de usuario con la EPS para garantizar que la entrega se realice correctamente.
 
-**Notificaciones y Alertas**
+### **Notificaciones y Alertas**
 
 * Recordatorios automáticos para que el usuario no olvide tomar su medicación.
 
