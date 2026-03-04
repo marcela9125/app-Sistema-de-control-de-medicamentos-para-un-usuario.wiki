@@ -7,5 +7,5 @@ Desarrollar una aplicación web que permita a los usuarios gestionar de manera e
 |-------------------------------------|-----------------------------|---------------|
 | Gina Marcela Acosta Ruiz            | gacostar1@ucentral.edu.co   | Desarrollador |
 | Gilberto Alonso Castillo Cristancho | gcastilloc@ucenntral.edu.co | Desarrollador |
-| Giovanny Alexander Briceño          | gbricenor@ucentral.edu.co   | Supervisor    |
+| Vinni                               | gbricenor@ucentral.edu.co   | Supervisor    |
 
