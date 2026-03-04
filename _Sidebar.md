@@ -1,3 +1,0 @@
-## Documentación
-
-- [Inicio](Home)
