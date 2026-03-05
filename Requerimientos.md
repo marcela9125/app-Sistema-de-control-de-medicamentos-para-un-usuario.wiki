@@ -39,17 +39,17 @@ Cada notificación deberá mostrar:
 Título de la notificación, mensaje o descripción, medicamento relacionado (si aplica), fecha y hora de la notificación, tipo de notificación (recordatorio de toma, medicamento omitido, tratamiento finalizado), estado de la notificación (leída / no leída).
 ### **Perfil de Usuario**
 
-* El sistema permitirá que los usuarios se registren con datos personales como nombre, dirección, EPS y otros datos relevantes.
+* El sistema permitirá que los usuarios se registren con datos personales como nombre completo, dirección, telefono, correo electronico, tipo de sangre, edad, peso, altura, EPS y si es alergico a algun medicamento y el nombre del medicamento.
 
-* Los usuarios deberán autenticarse para acceder a sus registros de medicamentos, historial, y configuraciones.
+* Los usuarios deberán autenticarse por medio de usuario y contraseña, para acceder a la aplicacion y tener acceso a sus registros de medicamentos, historial y configuraciones.
 
-* El sistema debe permitir la recuperación de contraseñas en caso de olvido.
+* El sistema debe permitir la recuperación de contraseñas en caso de olvido por medio de un enlace que redirige al usuario a un cuadro de dialogo donde nos indica que coloquemos la nueva conntraseña, la cual quedara guardada, para poder realizar su nuevo ingreso.
 
 ### **Gestión de Medicamentos**
 
-* El usuario podrá ingresar los medicamentos que está tomando, con detalles como nombre, dosis, frecuencia, y horario de toma.
+* El usuario podrá ingresar los medicamentos que está tomando, con detalles como nombre generico, miligramos, dosis, frecuencia, y horario de toma.
 
-* Permitir la modificación de los medicamentos registrados, como el cambio de dosis o horarios.
+* Permitir la modificación de los medicamentos registrados, como el cambio de dosis, frecuencia u horarios.
 
 * El usuario podrá eliminar medicamentos que ya no esté tomando o que haya dejado de usar.
 
