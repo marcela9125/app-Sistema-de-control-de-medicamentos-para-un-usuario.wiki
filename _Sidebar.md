@@ -2,6 +2,6 @@ ANALISIS
 
 [Requerimientos](Requerimientos)
 
-[Historias de usuario](Historiasdeusuario)
+[Historias de usuario](Historias-de-usuario)
 
 DISEÑO
