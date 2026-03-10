@@ -1,6 +1,6 @@
 Modelo Conceptual
 
-[Home](Sistema-de-control-de-medicamentos-para-un-usuario)
+[Home](sistema-de-control-de-medicamentos-para-un-usuario)
 
 
 Análisis
